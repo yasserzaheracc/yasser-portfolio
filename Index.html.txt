@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yasser Youssef Zaher | Professional Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .cert-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+        .gradient-bg { background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%); }
+        .glass-effect { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Hero Section -->
+    <header class="gradient-bg text-white py-20 px-6 text-center shadow-lg">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Yasser Youssef Zaher</h1>
+            <p class="text-xl md:text-2xl opacity-90 font-light mb-8">Financial Systems Specialist | Management Professional</p>
+            
+            <div class="flex flex-wrap justify-center gap-4 mb-10">
+                <span class="glass-effect px-4 py-2 rounded-full text-sm border border-white/20"><i class="fas fa-university mr-2"></i>Zagazig University</span>
+                <span class="glass-effect px-4 py-2 rounded-full text-sm border border-white/20"><i class="fas fa-check-circle mr-2"></i>Certified Oracle Financials</span>
+            </div>
+
+            <div class="flex justify-center gap-6">
+                <a href="#" class="bg-white text-blue-800 px-8 py-3 rounded-full font-bold hover:bg-gray-100 transition-all shadow-xl">
+                    <i class="fab fa-linkedin mr-2"></i>Connect on LinkedIn
+                </a>
+                <a href="#contact" class="border border-white px-8 py-3 rounded-full font-bold hover:bg-white/10 transition-all">
+                    Get In Touch
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto py-16 px-6">
+        
+        <!-- Category: Banking & Core Finance -->
+        <section class="mb-20">
+            <h2 class="text-3xl font-bold mb-10 border-l-8 border-blue-600 pl-4">Banking & Core Finance</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Banque Misr -->
+                <div class="cert-card bg-white p-8 rounded-2xl shadow-md border border-gray-100">
+                    <div class="text-blue-600 text-4xl mb-6"><i class="fas fa-landmark"></i></div>
+                    <h3 class="font-bold text-xl mb-2">Banque Misr Training</h3>
+                    <p class="text-gray-600 text-sm mb-6">Summer Internship Program. Specialized in banking operations and digital transformation in finance.</p>
+                    <div class="flex justify-between items-center text-xs font-bold uppercase tracking-wider text-gray-400">
+                        <span>SEPTEMBER 2020</span>
+                        <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full">COMPLETED</span>
+                    </div>
+                </div>
+
+                <!-- Financial Management Diploma -->
+                <div class="cert-card bg-white p-8 rounded-2xl shadow-md border border-gray-100">
+                    <div class="text-green-600 text-4xl mb-6"><i class="fas fa-chart-pie"></i></div>
+                    <h3 class="font-bold text-xl mb-2">Financial Management</h3>
+                    <p class="text-gray-600 text-sm mb-6">Professional Training Diploma covering advanced accounting and fiscal reporting.</p>
+                    <div class="flex justify-between items-center text-xs font-bold uppercase tracking-wider text-gray-400">
+                        <span>NOVEMBER 2021</span>
+                        <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full">DIPLOMATIC</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Category: Oracle Systems -->
+        <section class="mb-20">
+            <div class="bg-red-50 p-10 rounded-3xl border border-red-100">
+                <h2 class="text-3xl font-bold mb-10 border-l-8 border-red-600 pl-4 text-red-800">Oracle Specialization</h2>
+                <div class="grid md:grid-cols-2 gap-10">
+                    <!-- Oracle General -->
+                    <div class="cert-card bg-white p-8 rounded-2xl shadow-sm border border-red-100">
+                        <div class="text-red-600 text-4xl mb-6"><i class="fas fa-database"></i></div>
+                        <h3 class="font-bold text-xl mb-2 text-gray-800">Oracle Financial Course</h3>
+                        <p class="text-gray-600 text-sm mb-6">60 Comprehensive Contact Hours - Faculty of Commerce, Zagazig University.</p>
+                        <ul class="text-sm text-gray-500 mb-6 space-y-2">
+                            <li class="flex items-center"><i class="fas fa-check text-red-500 mr-2"></i> General Ledger Management</li>
+                            <li class="flex items-center"><i class="fas fa-check text-red-500 mr-2"></i> Payables & Receivables</li>
+                            <li class="flex items-center"><i class="fas fa-check text-red-500 mr-2"></i> Asset & Cash Management</li>
+                        </ul>
+                        <div class="flex justify-between items-center text-xs font-bold uppercase text-gray-400">
+                            <span>MAY 2022</span>
+                            <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full">CERTIFIED</span>
+                        </div>
+                    </div>
+
+                    <!-- Oracle R12 -->
+                    <div class="cert-card bg-white p-8 rounded-2xl shadow-sm border border-red-100">
+                        <div class="text-red-600 text-4xl mb-6"><i class="fas fa-server"></i></div>
+                        <h3 class="font-bold text-xl mb-2 text-gray-800">R12 E-Business Suite</h3>
+                        <p class="text-gray-600 text-sm mb-6">Essentials for Implementers (ZADI for IT). Technical setup and financial module deployment.</p>
+                        <div class="flex justify-between items-center text-xs font-bold uppercase text-gray-400">
+                            <span>MAY 2022</span>
+                            <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full">ID: 004303</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Category: Management & Business -->
+        <section class="mb-20">
+            <h2 class="text-3xl font-bold mb-10 border-l-8 border-purple-600 pl-4">Professional Management Track</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+                <!-- HR -->
+                <div class="cert-card bg-white p-4 rounded-xl shadow-sm border border-gray-100 text-center">
+                    <div class="text-purple-600 mb-2"><i class="fas fa-users"></i></div>
+                    <h3 class="font-bold text-sm">HR</h3>
+                    <p class="text-gray-400 text-[10px] mt-1">DIPLOMA 2021</p>
+                </div>
+                <!-- Mini MBA -->
+                <div class="cert-card bg-white p-4 rounded-xl shadow-sm border border-gray-100 text-center">
+                    <div class="text-purple-600 mb-2"><i class="fas fa-graduation-cap"></i></div>
+                    <h3 class="font-bold text-sm">Mini MBA</h3>
+                    <p class="text-gray-400 text-[10px] mt-1">DIPLOMA 2021</p>
+                </div>
+                <!-- Supply & Procurement -->
+                <div class="cert-card bg-white p-4 rounded-xl shadow-sm border border-gray-100 text-center">
+                    <div class="text-purple-600 mb-2"><i class="fas fa-truck-loading"></i></div>
+                    <h3 class="font-bold text-sm">Logistics</h3>
+                    <p class="text-gray-400 text-[10px] mt-1">DIPLOMA 2021</p>
+                </div>
+                <!-- Operations -->
+                <div class="cert-card bg-white p-4 rounded-xl shadow-sm border border-gray-100 text-center">
+                    <div class="text-purple-600 mb-2"><i class="fas fa-cogs"></i></div>
+                    <h3 class="font-bold text-sm">Operations</h3>
+                    <p class="text-gray-400 text-[10px] mt-1">DIPLOMA 2021</p>
+                </div>
+                <!-- Sales -->
+                <div class="cert-card bg-white p-4 rounded-xl shadow-sm border border-gray-100 text-center">
+                    <div class="text-purple-600 mb-2"><i class="fas fa-handshake"></i></div>
+                    <h3 class="font-bold text-sm">Sales</h3>
+                    <p class="text-gray-400 text-[10px] mt-1">DIPLOMA 2021</p>
+                </div>
+                <!-- Management -->
+                <div class="cert-card bg-white p-4 rounded-xl shadow-sm border border-gray-100 text-center">
+                    <div class="text-purple-600 mb-2"><i class="fas fa-briefcase"></i></div>
+                    <h3 class="font-bold text-sm">Mgmt</h3>
+                    <p class="text-gray-400 text-[10px] mt-1">DIPLOMA 2021</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="max-w-2xl mx-auto text-center py-10 bg-white rounded-3xl shadow-xl border border-gray-100 px-6">
+            <h2 class="text-3xl font-bold mb-4">Let's Work Together</h2>
+            <p class="text-gray-600 mb-8">Ready to discuss Financial Systems or Management opportunities?</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="mailto:yasser@example.com" class="bg-blue-600 text-white px-8 py-3 rounded-full font-bold hover:bg-blue-700 transition-all">
+                    Email Me
+                </a>
+                <a href="#" class="bg-gray-800 text-white px-8 py-3 rounded-full font-bold hover:bg-gray-900 transition-all">
+                    Download CV
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-12 text-center text-sm">
+        <div class="mb-6 text-2xl text-white">
+            <i class="fab fa-linkedin mx-2 hover:text-blue-400 cursor-pointer"></i>
+            <i class="fab fa-github mx-2 hover:text-white cursor-pointer"></i>
+            <i class="fas fa-envelope mx-2 hover:text-red-400 cursor-pointer"></i>
+        </div>
+        <p>© 2024 Yasser Youssef Zaher. Built for Professional Excellence.</p>
+    </footer>
+
+</body>
+</html>
